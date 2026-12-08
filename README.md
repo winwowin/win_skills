@@ -13,6 +13,19 @@ A Codex skill library for Frappe/ERPNext development, web performance, and handi
 | [Session Handoff](skills/session-handoff/) | Record verified progress, approaches already tried, and the next step so work can resume in a new session. |
 | [Perceived Web Performance](skills/perceived-web-performance/) | Measure and improve how quickly ERP pages load and respond while preserving server confirmation for business actions. Invoke with `$perceived-web-performance`. |
 
+### Frappe and ERPNext workflows
+
+| Skill | When to use it |
+| --- | --- |
+| [Frappe Customization](skills/frappe-customization/) | Add fields, DocType rules, or workflows using the extension points supported by the installed version. |
+| [Frappe Permission Review](skills/frappe-permission-review/) | Verify who can read, edit, export, or approve records by role, scope, and document state. |
+| [ERPNext Stock Validation](skills/erpnext-stock-validation/) | Check repacking, box-to-piece conversion, warehouse transfers, and batch or serial tracking against the stock ledger. |
+| [Frappe Site Migration](skills/frappe-site-migration/) | Rehearse an upgrade, backfill, or site move and verify recovery and business data before release. |
+| [Frappe Desk UX Review](skills/frappe-desk-ux-review/) | Review forms and reports for operator usability, Thai labels, keyboard access, and clear feedback. |
+| [ERPNext Process Documentation](skills/erpnext-process-docs/) | Write an SOP or diagram for a verified warehouse, purchasing, or approval process. |
+| [Frappe Change Review](skills/frappe-change-review/) | Review a diff before merge or release for lifecycle, permission, ledger, background job, and migration issues. |
+| [Project Lessons](skills/project-lessons/) | Record a verified lesson or convention for later work in the same project. |
+
 ### Curated skills
 
 | Skill | When to use it |
@@ -44,6 +57,7 @@ Copy-Item -LiteralPath $skill.FullName -Destination $target -Recurse
 ### Sources and licenses
 
 - Both original skills retain the files from the repository owner's ZIP packages.
+- The Frappe and ERPNext workflows were written for this library. They link to official documentation where relevant.
 - The curated skills from Addy Osmani use the MIT license and include a `LICENSE` file in each folder. Source-Driven Development and Spec-Driven Development were adapted to work as standalone skills. [Upstream Agent Skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488)
 - Grill Me uses the MIT license and includes the Grilling workflow as a reference in the same package for use with Codex. [Upstream Grill Me](https://github.com/mattpocock/skills/tree/9169c92c5e536f285f006f878095963b4afc675e/skills/productivity/grill-me) · [Upstream Grilling](https://github.com/mattpocock/skills/tree/9169c92c5e536f285f006f878095963b4afc675e/skills/productivity/grilling)
 
@@ -63,6 +77,19 @@ Copy-Item -LiteralPath $skill.FullName -Destination $target -Recurse
 | --- | --- |
 | [Session Handoff](skills/session-handoff/) | บันทึกสิ่งที่ตรวจสอบแล้ว แนวทางที่ลองแล้ว และขั้นตอนถัดไปเพื่อกลับมาทำงานต่อ |
 | [Perceived Web Performance](skills/perceived-web-performance/) | หน้า ERP โหลดหรือโต้ตอบช้า ต้องวัดเส้นทางการใช้งานและปรับโดยรักษาการยืนยันจากเซิร์ฟเวอร์ เรียกด้วย `$perceived-web-performance` |
+
+### สกิลสำหรับงาน Frappe และ ERPNext
+
+| สกิล | ใช้กับงาน |
+| --- | --- |
+| [Frappe Customization](skills/frappe-customization/) | เพิ่มฟิลด์ กฎใน DocType หรือขั้นตอนงานผ่านช่องทางที่เวอร์ชันปัจจุบันรองรับ |
+| [Frappe Permission Review](skills/frappe-permission-review/) | ตรวจว่าใครอ่าน แก้ไข ส่งออก หรืออนุมัติเอกสารได้ตามบทบาท ขอบเขตข้อมูล และสถานะเอกสาร |
+| [ERPNext Stock Validation](skills/erpnext-stock-validation/) | ตรวจการแบ่งบรรจุ แปลงกล่องเป็นชิ้น โอนคลัง และติดตามล็อตหรือเลขซีเรียลเทียบกับบัญชีสต็อก |
+| [Frappe Site Migration](skills/frappe-site-migration/) | ซ้อมอัปเกรด เติมข้อมูลย้อนหลัง หรือย้ายไซต์ พร้อมตรวจข้อมูลธุรกิจและวิธีกู้คืนก่อนขึ้นระบบ |
+| [Frappe Desk UX Review](skills/frappe-desk-ux-review/) | ตรวจฟอร์มและรายงานให้พนักงานใช้งานง่าย อ่านป้ายภาษาไทยได้ ใช้คีย์บอร์ดได้ และเห็นผลของแต่ละการกระทำ |
+| [ERPNext Process Documentation](skills/erpnext-process-docs/) | ทำคู่มือหรือแผนภาพจากกระบวนการคลัง จัดซื้อ หรืออนุมัติที่ตรวจสอบแล้ว |
+| [Frappe Change Review](skills/frappe-change-review/) | ตรวจ diff ก่อนรวมโค้ดหรือขึ้นระบบ โดยดูสถานะเอกสาร สิทธิ์ บัญชีสต็อก งานเบื้องหลัง และการย้ายข้อมูล |
+| [Project Lessons](skills/project-lessons/) | บันทึกบทเรียนหรือแนวทางที่ยืนยันแล้วสำหรับใช้กับงานครั้งถัดไปในโปรเจกต์เดียวกัน |
 
 ### สกิลเสริมที่คัดไว้
 
@@ -95,6 +122,7 @@ Copy-Item -LiteralPath $skill.FullName -Destination $target -Recurse
 ### ต้นทางและไลเซนส์
 
 - สกิลที่สร้างเองทั้งสองชุดมาจาก ZIP ที่เจ้าของรีโปส่งให้ โดยเก็บไฟล์จากแพ็กเกจตามต้นฉบับ
+- สกิลสำหรับงาน Frappe และ ERPNext เขียนขึ้นสำหรับคลังนี้ โดยมีลิงก์อ้างอิงเอกสารทางการตามงานที่เกี่ยวข้อง
 - สกิลเสริมจาก Addy Osmani ใช้ MIT และมีไฟล์ `LICENSE` ในแต่ละโฟลเดอร์ ปรับการอ้างถึงเครื่องมือและสกิลอื่นใน Source-Driven Development และ Spec-Driven Development ให้ใช้แยกได้ [ต้นฉบับ Agent Skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488)
 - Grill Me ใช้ MIT โดยรวมขั้นตอนจาก Grilling เป็นไฟล์อ้างอิงในแพ็กเกจเดียว และเรียกใช้ผ่าน Codex ได้ [ต้นฉบับ Grill Me](https://github.com/mattpocock/skills/tree/9169c92c5e536f285f006f878095963b4afc675e/skills/productivity/grill-me) · [ต้นฉบับ Grilling](https://github.com/mattpocock/skills/tree/9169c92c5e536f285f006f878095963b4afc675e/skills/productivity/grilling)
 
